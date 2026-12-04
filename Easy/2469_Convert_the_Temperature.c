@@ -2,7 +2,7 @@
  * Note: The returned array must be malloced, assume caller calls free().
  */
 double* convertTemperature(double celsius, int* returnSize) {
-    double *ans = (double*)malloc(2 * sizeof(double));
+    double *ans = (double*)malloc(2 * sizeof(double)); //type casting
     *returnSize = 2;
     double kelvin = celsius + 273.15;
     double fahrenheit = celsius * 1.80 + 32.00;
